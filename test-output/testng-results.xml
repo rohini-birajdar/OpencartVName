@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T23:52:47 IST" name="Suite" finished-at="2026-12-08T23:53:04 IST" duration-ms="17251">
+    <groups>
+      <group name="Master">
+        <method signature="LoginTest.test_Login()[pri:0, instance:testCases.LoginTest@7a8c8dcf]" name="test_Login" class="testCases.LoginTest"/>
+        <method signature="Registearation_page.test_account_Registration()[pri:0, instance:testCases.Registearation_page@ba2f4ec]" name="test_account_Registration" class="testCases.Registearation_page"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="LoginTest.test_Login()[pri:0, instance:testCases.LoginTest@7a8c8dcf]" name="test_Login" class="testCases.LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="Registearation_page.test_account_Registration()[pri:0, instance:testCases.Registearation_page@ba2f4ec]" name="test_account_Registration" class="testCases.Registearation_page"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-12-08T23:52:47 IST" name="Test" finished-at="2026-12-08T23:53:04 IST" duration-ms="17251">
+      <class name="testCases.LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.LoginTest@7a8c8dcf]" started-at="2026-12-08T23:52:59 IST" name="setup" finished-at="2026-12-08T23:53:02 IST" duration-ms="2450" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_Login()[pri:0, instance:testCases.LoginTest@7a8c8dcf]" started-at="2026-12-08T23:53:02 IST" name="test_Login" finished-at="2026-12-08T23:53:04 IST" duration-ms="2414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method is-config="true" signature="teadDown()[pri:0, instance:testCases.LoginTest@7a8c8dcf]" started-at="2026-12-08T23:53:04 IST" name="teadDown" finished-at="2026-12-08T23:53:04 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teadDown -->
+      </class> <!-- testCases.LoginTest -->
+      <class name="testCases.Registearation_page">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.Registearation_page@ba2f4ec]" started-at="2026-12-08T23:52:47 IST" name="setup" finished-at="2026-12-08T23:52:53 IST" duration-ms="5682" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_account_Registration()[pri:0, instance:testCases.Registearation_page@ba2f4ec]" started-at="2026-12-08T23:52:53 IST" name="test_account_Registration" finished-at="2026-12-08T23:52:59 IST" duration-ms="5641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_account_Registration -->
+        <test-method is-config="true" signature="teadDown()[pri:0, instance:testCases.Registearation_page@ba2f4ec]" started-at="2026-12-08T23:52:59 IST" name="teadDown" finished-at="2026-12-08T23:52:59 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teadDown -->
+      </class> <!-- testCases.Registearation_page -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
